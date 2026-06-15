@@ -1,0 +1,47 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+.main{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    margin: 100px;
+
+}
+
+form{
+    box-shadow: 4px 4px 4px 4px rgba(0, 0, 0, 0.1);
+    border-radius: 20px;
+    height: 400px;
+    width: 350px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+input{
+    height: 30px;
+    width: 80%;
+    /* border-radius: 10px; */
+    border: none;
+    border-bottom: 1px solid black;
+}
+
+input::placeholder{
+    padding: 10px;
+}
+
+.add-info{
+    font-size: 20px;
+    padding: 20px;
+    border: none;
+    border-radius: 20px;
+}
+
+
+
+

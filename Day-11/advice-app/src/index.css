@@ -1,0 +1,33 @@
+*{
+  margin: 0;
+  padding: 0;
+}
+
+.loader{
+  margin-top: 300px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.advice{
+  margin-top: 300px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+
+.btn{
+  margin-top: 60px;
+  height: 80px;
+  width: 180px;
+  font-size: 30px;
+  border-radius: 20px;
+}
+
+.btn:hover{
+  background-color: blue;
+  height: 60px;
+  width: 160px;
+}

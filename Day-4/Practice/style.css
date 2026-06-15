@@ -1,0 +1,88 @@
+*{
+    @import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Press+Start+2P&family=SN+Pro:ital,wght@0,200..900;1,200..900&display=swap');
+    font-family: "Inter", sans-serif;
+}
+
+html,body{
+    height: 100%;
+    width: 100%;
+    padding: 0;
+    margin: 0;
+}
+
+.main{
+    height: 90vh;
+    width: 100%;
+    background-image: url(https://www.frandroid.com/wp-content/uploads/2022/10/netflix-octobre-contenus-2022.jpg);
+    position: relative;
+   
+}
+
+.main::after{
+    content: "";
+    background-color: rgba(39, 38, 38, 0.582);
+    height: 100%;
+    width: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+#para{
+    font-size: 20px;
+    color: white;
+    margin-top: -10px;
+
+}
+
+h1{
+    font-size: 50px;
+    color: white;
+}
+
+.footer{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    background-color: black;
+    color: white;
+}
+
+.signin{
+    position: relative;
+    left: 93%;
+    top: 20px;
+    background-color: red;
+    color: white;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: bold;
+    padding: 8px;
+    padding-left: 20px;
+    padding-right: 20px;
+    z-index: 1;
+}
+
+.info{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    z-index: 1;
+
+}
+
+img{
+    height: 300px;
+    width: 400px;
+}
+
+.btn{
+    width: 300px;
+    height: 50px;
+    font-size: 20px;
+    background-color: red;
+    color: white;
+    border: none;
+}
