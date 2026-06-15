@@ -1,0 +1,41 @@
+
+
+body{
+    background-color: black;
+    
+}
+
+/* h1{
+    color: red;
+} */
+
+h1{
+color: red;
+
+animation: scroll-left 12s linear infinite;
+}
+
+@keyframes scroll-left{
+    from{
+        transform: translate(100%);
+    }
+    to{
+        transform: translate(-20%);
+    }
+}
+
+.image-2{
+    margin-top: 35px;
+}
+
+.image{
+    margin-top: 20px;
+}
+
+.all-image{
+    height: 250px;
+    width: 250px;
+    border: 5px solid white;
+    margin-left: 35px;
+    
+}
