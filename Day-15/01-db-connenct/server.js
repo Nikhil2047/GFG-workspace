@@ -2,11 +2,17 @@ const express = require("express")
 
 const mongoose = require("mongoose");
 
+const dotenv = require("dotenv");
+
+dotenv.config();
+
 const app = express();
 
 app.use(express.json())
 
-mongoose.connect("mongodb+srv://Nikhil:DLQDg7QAUeppuqph@cluster0.ofkdlo5.mongodb.net/test-db?appName=Cluster0")
+const url =process.env.DATABASE_URI;
+
+mongoose.connect(url);
 
 const User = mongoose.model("users",{
     name:String,

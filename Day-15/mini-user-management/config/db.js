@@ -1,6 +1,9 @@
 const mongoose = require("mongoose");
+const dotenv = require("dotenv");
 
-const url = ("mongodb+srv://Nikhil:DLQDg7QAUeppuqph@cluster0.ofkdlo5.mongodb.net/mini-user-management-project?appName=Cluster0")
+dotenv.config();
+
+const url = process.env.DATABASE_URI;
 
 const connectDB = async()=>{
     try {
